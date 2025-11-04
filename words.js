@@ -39,6 +39,21 @@ export const options = {
       "A letter",
       "Pull the heart off and read five",
       "https://poooooooooju.vercel.app/"
+    ],
+    [
+      "Move the papers",
+      "Notes on a fridge, and what is inside it",
+      "https://poooooooju.vercel.app/"
+    ],
+    [
+      "A field guide",
+      "Four beautiful things that lost to you",
+      "https://pooooooooju.vercel.app/"
+    ],
+    [
+      "Still",
+      "One star for every day since",
+      "https://suzarun.github.io/days/"
     ]
   ]
 };
